@@ -1,0 +1,41 @@
+STUDENT DETAILS
+
+1. Student ID: ST001
+   Name: Raj Kumar
+   Age: 20
+   Gender: Male
+   Department: Computer Science
+   Year: 2nd Year
+   Email: raj@example.com
+
+2. Student ID: ST002
+   Name: Priya Sharma
+   Age: 19
+   Gender: Female
+   Department: BCA
+   Year: 1st Year
+   Email: priya@example.com
+
+3. Student ID: ST003
+   Name: Arun Raj
+   Age: 21
+   Gender: Male
+   Department: IT
+   Year: 3rd Year
+   Email: arun@example.com
+
+4. Student ID: ST004
+   Name: Divya
+   Age: 20
+   Gender: Female
+   Department: Mathematics
+   Year: 2nd Year
+   Email: divya@example.com
+
+5. Student ID: ST005
+   Name: Karthik
+   Age: 22
+   Gender: Male
+   Department: Commerce
+   Year: 3rd Year
+   Email: karthik@example.com
